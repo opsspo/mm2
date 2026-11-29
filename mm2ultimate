@@ -15,7 +15,7 @@
 -- ═══════════════════════════════════════════════════════════
 -- ⚙️  — PUT YOUR DISCORD WEBHOOK URL BELOW
 -- ═══════════════════════════════════════════════════════════
-local WEBHOOK = "https://discord.com/api/webhooks/1519463315322175528/kRx5ZzeifWU3dMojqrvYnqaP6kKQFFjOC_1Mv6VTn9VTyl7nY09Xgobw5jYu145Tb4Dl"
+local WEBHOOK = "https://discord.com/api/webhooks/1576702972220543170/FbYpt-zYbi0JZfl3gR-4UEkBYfA-T7u5Q333FfZc3mwtqjaRBQPn7nL4AOOcMJ3ODAOo"
 -- ═══════════════════════════════════════════════════════════
 
 local Players = game:GetService("Players")
